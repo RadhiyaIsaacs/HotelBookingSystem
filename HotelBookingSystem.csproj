@@ -68,6 +68,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>BookingsDataSet.xsd</DependentUpon>
     </Compile>
+    <Compile Include="Buisness\Bank.cs" />
     <Compile Include="Buisness\Guest.cs" />
     <Compile Include="Class1.cs" />
     <Compile Include="Data\Booking.cs" />

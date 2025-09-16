@@ -6,14 +6,15 @@ using System.Threading.Tasks;
 
 namespace HotelBookingSystem.Buisness
 {
-    internal class Guest
+    public class Guest
     {
-        private string GuestID;
-
-        public string getGuestID
-        {
-            get { return GuestID; }
-            set { GuestID = value; }
-        }
+        private string name, address, phone, email;
+        private string gID;
+        public string GuestId { get; set; }
+        public string Name { get; set; }
+        public string Address { get; set; }
+        public string Phone { get; set; }
+        public string Email { get; set; }
     }
+
 }

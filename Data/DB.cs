@@ -14,7 +14,7 @@ namespace HotelBookingSystem.Data
     public class DB
     {
         #region Variables
-        private string strConn = Settings.Default.BookingsConnectionString;
+        protected  string strConn = Settings.Default.BookingsConnectionString;
         protected SqlConnection cnMain;
         protected DataSet dsMain;
         protected SqlDataAdapter daMain;

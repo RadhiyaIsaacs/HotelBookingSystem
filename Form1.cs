@@ -1,4 +1,5 @@
-﻿using System;
+﻿using HotelBookingSystem.Buisness;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,6 +13,7 @@ namespace HotelBookingSystem
 {
     public partial class Form1 : Form
     {
+        Booking booking;
         public Form1()
         {
             InitializeComponent();
@@ -46,5 +48,41 @@ namespace HotelBookingSystem
         {
             
         }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+        public void PopulateObject()
+        {
+            booking.NoRooms = comboBox1.SelectedItem.ToString();
+            booking.CheckIn =  /// i googled and theres this thing where u can choose a range of dates or u can just select 1 ... what are we doing ?
+            // get the rooms 
+            // 
+        }
+        public void setUpRoomListView()
+        {
+            listView1.Clear();
+            ListView.Columns.Insert(0, "RoomID", 120, HorizontalAlignment.Left);
+            // what else can we show ?
+            // need to loop through the available rooms and add it to the view :  foreach (Employee employee in employees)
+            {
+                //employeeDetails = new ListViewItem();
+                //employeeDetails.Text = employee.ID.ToString();
+            //    employeeDetails.SubItems.Add(employee.EmployeeID.ToString());
+            // then i the activated method we call setup
+            // how are we choosing the rooms?
+            //
+            } // check boxs next to available rooms and limit the number of checks they can do to the number of rooms they ask for
     }
-}
+
+        private void tabPage1_Click(object sender, EventArgs e)
+        {
+
+        }
+    }

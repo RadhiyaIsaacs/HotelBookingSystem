@@ -12,6 +12,7 @@
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
     <PublishUrl>publish\</PublishUrl>
     <Install>true</Install>
     <InstallFrom>Disk</InstallFrom>
@@ -24,7 +25,6 @@
     <MapFileExtensions>true</MapFileExtensions>
     <ApplicationRevision>0</ApplicationRevision>
     <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
-    <IsWebBootstrapper>false</IsWebBootstrapper>
     <UseApplicationTrust>false</UseApplicationTrust>
     <BootstrapperEnabled>true</BootstrapperEnabled>
   </PropertyGroup>
@@ -69,9 +69,10 @@
       <DependentUpon>BookingsDataSet.xsd</DependentUpon>
     </Compile>
     <Compile Include="Buisness\Bank.cs" />
+    <Compile Include="Buisness\Booking.cs" />
     <Compile Include="Buisness\Guest.cs" />
+    <Compile Include="Buisness\Room.cs" />
     <Compile Include="Class1.cs" />
-    <Compile Include="Data\Booking.cs" />
     <Compile Include="Data\DB.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -138,6 +139,13 @@
     <Content Include="Bookings_log.ldf">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       <DependentUpon>Bookings.mdf</DependentUpon>
+    </Content>
+    <Content Include="HotelDB.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="HotelDB_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>HotelDB.mdf</DependentUpon>
     </Content>
     <None Include="Resources\PK_logo %285%29.png" />
     <None Include="Resources\PK_logo %284%29.png" />

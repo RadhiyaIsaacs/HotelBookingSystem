@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.ReservationTab = new System.Windows.Forms.TabControl();
-            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.Reservation = new System.Windows.Forms.TabPage();
             this.button6 = new System.Windows.Forms.Button();
             this.label15 = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
@@ -41,25 +41,26 @@
             this.label4 = new System.Windows.Forms.Label();
             this.comboBox1 = new System.Windows.Forms.ComboBox();
             this.label3 = new System.Windows.Forms.Label();
-            this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.button8 = new System.Windows.Forms.Button();
-            this.button7 = new System.Windows.Forms.Button();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.label19 = new System.Windows.Forms.Label();
-            this.listView2 = new System.Windows.Forms.ListView();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.label18 = new System.Windows.Forms.Label();
-            this.label17 = new System.Windows.Forms.Label();
-            this.label16 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.tabPage3 = new System.Windows.Forms.TabPage();
+            this.GuestTab = new System.Windows.Forms.TabPage();
+            this.searchGuest = new System.Windows.Forms.Button();
+            this.searchBtn = new System.Windows.Forms.Button();
+            this.guestCancel = new System.Windows.Forms.Button();
+            this.saveBtn = new System.Windows.Forms.Button();
+            this.guestIdTxtBox = new System.Windows.Forms.TextBox();
+            this.guestIdLabel = new System.Windows.Forms.Label();
+            this.guestList = new System.Windows.Forms.ListView();
+            this.addTxtBox = new System.Windows.Forms.TextBox();
+            this.emailTxtBox = new System.Windows.Forms.TextBox();
+            this.phoneTxtBox = new System.Windows.Forms.TextBox();
+            this.idTxtBox = new System.Windows.Forms.TextBox();
+            this.nameTxtBox = new System.Windows.Forms.TextBox();
+            this.addLabel = new System.Windows.Forms.Label();
+            this.emailLabel = new System.Windows.Forms.Label();
+            this.PhoneLabel = new System.Windows.Forms.Label();
+            this.idLabel = new System.Windows.Forms.Label();
+            this.nameLabel = new System.Windows.Forms.Label();
+            this.newGuestButton = new System.Windows.Forms.Button();
+            this.PaymentTab = new System.Windows.Forms.TabPage();
             this.textBox11 = new System.Windows.Forms.TextBox();
             this.label24 = new System.Windows.Forms.Label();
             this.button10 = new System.Windows.Forms.Button();
@@ -84,52 +85,51 @@
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.label10 = new System.Windows.Forms.Label();
             this.ReservationTab.SuspendLayout();
-            this.tabPage1.SuspendLayout();
-            this.tabPage2.SuspendLayout();
-            this.tabPage3.SuspendLayout();
+            this.Reservation.SuspendLayout();
+            this.GuestTab.SuspendLayout();
+            this.PaymentTab.SuspendLayout();
             this.panel2.SuspendLayout();
             this.flowLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // ReservationTab
             // 
-            this.ReservationTab.Controls.Add(this.tabPage1);
-            this.ReservationTab.Controls.Add(this.tabPage2);
-            this.ReservationTab.Controls.Add(this.tabPage3);
+            this.ReservationTab.Controls.Add(this.Reservation);
+            this.ReservationTab.Controls.Add(this.GuestTab);
+            this.ReservationTab.Controls.Add(this.PaymentTab);
             this.ReservationTab.Location = new System.Drawing.Point(12, 168);
             this.ReservationTab.Name = "ReservationTab";
             this.ReservationTab.SelectedIndex = 0;
-            this.ReservationTab.Size = new System.Drawing.Size(753, 372);
+            this.ReservationTab.Size = new System.Drawing.Size(753, 432);
             this.ReservationTab.TabIndex = 0;
             // 
-            // tabPage1
+            // Reservation
             // 
-            this.tabPage1.BackColor = System.Drawing.Color.OldLace;
-            this.tabPage1.Controls.Add(this.button6);
-            this.tabPage1.Controls.Add(this.label15);
-            this.tabPage1.Controls.Add(this.label14);
-            this.tabPage1.Controls.Add(this.label13);
-            this.tabPage1.Controls.Add(this.listView1);
-            this.tabPage1.Controls.Add(this.button3);
-            this.tabPage1.Controls.Add(this.monthCalendar1);
-            this.tabPage1.Controls.Add(this.label5);
-            this.tabPage1.Controls.Add(this.label4);
-            this.tabPage1.Controls.Add(this.comboBox1);
-            this.tabPage1.Controls.Add(this.label3);
-            this.tabPage1.Location = new System.Drawing.Point(4, 22);
-            this.tabPage1.Name = "tabPage1";
-            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(745, 346);
-            this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "Reservation";
-            this.tabPage1.Click += new System.EventHandler(this.tabPage1_Click);
+            this.Reservation.BackColor = System.Drawing.Color.OldLace;
+            this.Reservation.Controls.Add(this.button6);
+            this.Reservation.Controls.Add(this.label15);
+            this.Reservation.Controls.Add(this.label14);
+            this.Reservation.Controls.Add(this.label13);
+            this.Reservation.Controls.Add(this.listView1);
+            this.Reservation.Controls.Add(this.button3);
+            this.Reservation.Controls.Add(this.monthCalendar1);
+            this.Reservation.Controls.Add(this.label5);
+            this.Reservation.Controls.Add(this.label4);
+            this.Reservation.Controls.Add(this.comboBox1);
+            this.Reservation.Controls.Add(this.label3);
+            this.Reservation.Location = new System.Drawing.Point(4, 22);
+            this.Reservation.Name = "Reservation";
+            this.Reservation.Padding = new System.Windows.Forms.Padding(3);
+            this.Reservation.Size = new System.Drawing.Size(745, 406);
+            this.Reservation.TabIndex = 0;
+            this.Reservation.Text = "Reservation";
             // 
             // button6
             // 
             this.button6.BackColor = System.Drawing.Color.DarkSlateGray;
             this.button6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button6.ForeColor = System.Drawing.Color.Linen;
-            this.button6.Location = new System.Drawing.Point(645, 300);
+            this.button6.Location = new System.Drawing.Point(664, 377);
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(75, 23);
             this.button6.TabIndex = 10;
@@ -177,7 +177,7 @@
             this.button3.BackColor = System.Drawing.Color.DarkSlateGray;
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button3.ForeColor = System.Drawing.SystemColors.Info;
-            this.button3.Location = new System.Drawing.Point(76, 300);
+            this.button3.Location = new System.Drawing.Point(79, 380);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(115, 23);
             this.button3.TabIndex = 5;
@@ -226,7 +226,6 @@
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(121, 21);
             this.comboBox1.TabIndex = 1;
-            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
             // label3
             // 
@@ -237,200 +236,216 @@
             this.label3.TabIndex = 0;
             this.label3.Text = "Number of Rooms";
             // 
-            // tabPage2
+            // GuestTab
             // 
-            this.tabPage2.BackColor = System.Drawing.Color.OldLace;
-            this.tabPage2.Controls.Add(this.button8);
-            this.tabPage2.Controls.Add(this.button7);
-            this.tabPage2.Controls.Add(this.textBox6);
-            this.tabPage2.Controls.Add(this.label19);
-            this.tabPage2.Controls.Add(this.listView2);
-            this.tabPage2.Controls.Add(this.textBox5);
-            this.tabPage2.Controls.Add(this.textBox4);
-            this.tabPage2.Controls.Add(this.textBox3);
-            this.tabPage2.Controls.Add(this.textBox2);
-            this.tabPage2.Controls.Add(this.textBox1);
-            this.tabPage2.Controls.Add(this.label18);
-            this.tabPage2.Controls.Add(this.label17);
-            this.tabPage2.Controls.Add(this.label16);
-            this.tabPage2.Controls.Add(this.label12);
-            this.tabPage2.Controls.Add(this.label11);
-            this.tabPage2.Controls.Add(this.button5);
-            this.tabPage2.Controls.Add(this.button4);
-            this.tabPage2.Location = new System.Drawing.Point(4, 22);
-            this.tabPage2.Name = "tabPage2";
-            this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(745, 346);
-            this.tabPage2.TabIndex = 1;
-            this.tabPage2.Text = "Guest Details";
+            this.GuestTab.BackColor = System.Drawing.Color.OldLace;
+            this.GuestTab.Controls.Add(this.searchGuest);
+            this.GuestTab.Controls.Add(this.searchBtn);
+            this.GuestTab.Controls.Add(this.guestCancel);
+            this.GuestTab.Controls.Add(this.saveBtn);
+            this.GuestTab.Controls.Add(this.guestIdTxtBox);
+            this.GuestTab.Controls.Add(this.guestIdLabel);
+            this.GuestTab.Controls.Add(this.guestList);
+            this.GuestTab.Controls.Add(this.addTxtBox);
+            this.GuestTab.Controls.Add(this.emailTxtBox);
+            this.GuestTab.Controls.Add(this.phoneTxtBox);
+            this.GuestTab.Controls.Add(this.idTxtBox);
+            this.GuestTab.Controls.Add(this.nameTxtBox);
+            this.GuestTab.Controls.Add(this.addLabel);
+            this.GuestTab.Controls.Add(this.emailLabel);
+            this.GuestTab.Controls.Add(this.PhoneLabel);
+            this.GuestTab.Controls.Add(this.idLabel);
+            this.GuestTab.Controls.Add(this.nameLabel);
+            this.GuestTab.Controls.Add(this.newGuestButton);
+            this.GuestTab.Location = new System.Drawing.Point(4, 22);
+            this.GuestTab.Name = "GuestTab";
+            this.GuestTab.Padding = new System.Windows.Forms.Padding(3);
+            this.GuestTab.Size = new System.Drawing.Size(745, 406);
+            this.GuestTab.TabIndex = 1;
+            this.GuestTab.Text = "Guest Details";
+            this.GuestTab.Click += new System.EventHandler(this.GuestTab_Click);
             // 
-            // button8
+            // searchGuest
             // 
-            this.button8.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button8.ForeColor = System.Drawing.Color.Linen;
-            this.button8.Location = new System.Drawing.Point(564, 317);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(75, 23);
-            this.button8.TabIndex = 16;
-            this.button8.Text = "Cancel";
-            this.button8.UseVisualStyleBackColor = false;
+            this.searchGuest.Location = new System.Drawing.Point(596, 60);
+            this.searchGuest.Name = "searchGuest";
+            this.searchGuest.Size = new System.Drawing.Size(101, 23);
+            this.searchGuest.TabIndex = 18;
+            this.searchGuest.Text = "Search";
+            this.searchGuest.UseVisualStyleBackColor = true;
+            this.searchGuest.Click += new System.EventHandler(this.searchGuest_Click);
             // 
-            // button7
+            // searchBtn
             // 
-            this.button7.BackColor = System.Drawing.Color.DarkSlateGray;
-            this.button7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button7.ForeColor = System.Drawing.Color.Linen;
-            this.button7.Location = new System.Drawing.Point(664, 317);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(75, 23);
-            this.button7.TabIndex = 15;
-            this.button7.Text = "Save";
-            this.button7.UseVisualStyleBackColor = false;
+            this.searchBtn.Location = new System.Drawing.Point(364, 17);
+            this.searchBtn.Name = "searchBtn";
+            this.searchBtn.Size = new System.Drawing.Size(114, 23);
+            this.searchBtn.TabIndex = 17;
+            this.searchBtn.Text = "Search Guest";
+            this.searchBtn.UseVisualStyleBackColor = true;
+            this.searchBtn.Click += new System.EventHandler(this.searchBtn_Click);
             // 
-            // textBox6
+            // guestCancel
             // 
-            this.textBox6.Location = new System.Drawing.Point(475, 60);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(100, 20);
-            this.textBox6.TabIndex = 14;
+            this.guestCancel.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.guestCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.guestCancel.ForeColor = System.Drawing.Color.Linen;
+            this.guestCancel.Location = new System.Drawing.Point(564, 317);
+            this.guestCancel.Name = "guestCancel";
+            this.guestCancel.Size = new System.Drawing.Size(75, 23);
+            this.guestCancel.TabIndex = 16;
+            this.guestCancel.Text = "Cancel";
+            this.guestCancel.UseVisualStyleBackColor = false;
+            this.guestCancel.Click += new System.EventHandler(this.guestCancel_Click);
             // 
-            // label19
+            // saveBtn
             // 
-            this.label19.AutoSize = true;
-            this.label19.Location = new System.Drawing.Point(361, 63);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(77, 13);
-            this.label19.TabIndex = 13;
-            this.label19.Text = "Enter Guest ID";
+            this.saveBtn.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.saveBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.saveBtn.ForeColor = System.Drawing.Color.Linen;
+            this.saveBtn.Location = new System.Drawing.Point(664, 317);
+            this.saveBtn.Name = "saveBtn";
+            this.saveBtn.Size = new System.Drawing.Size(75, 23);
+            this.saveBtn.TabIndex = 15;
+            this.saveBtn.Text = "Save";
+            this.saveBtn.UseVisualStyleBackColor = false;
+            this.saveBtn.Click += new System.EventHandler(this.saveBtn_Click);
             // 
-            // listView2
+            // guestIdTxtBox
             // 
-            this.listView2.HideSelection = false;
-            this.listView2.Location = new System.Drawing.Point(361, 97);
-            this.listView2.Name = "listView2";
-            this.listView2.Size = new System.Drawing.Size(336, 97);
-            this.listView2.TabIndex = 12;
-            this.listView2.UseCompatibleStateImageBehavior = false;
+            this.guestIdTxtBox.Location = new System.Drawing.Point(475, 60);
+            this.guestIdTxtBox.Name = "guestIdTxtBox";
+            this.guestIdTxtBox.Size = new System.Drawing.Size(100, 20);
+            this.guestIdTxtBox.TabIndex = 14;
             // 
-            // textBox5
+            // guestIdLabel
             // 
-            this.textBox5.Location = new System.Drawing.Point(147, 159);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(100, 20);
-            this.textBox5.TabIndex = 11;
+            this.guestIdLabel.AutoSize = true;
+            this.guestIdLabel.Location = new System.Drawing.Point(361, 63);
+            this.guestIdLabel.Name = "guestIdLabel";
+            this.guestIdLabel.Size = new System.Drawing.Size(77, 13);
+            this.guestIdLabel.TabIndex = 13;
+            this.guestIdLabel.Text = "Enter Guest ID";
             // 
-            // textBox4
+            // guestList
             // 
-            this.textBox4.Location = new System.Drawing.Point(147, 233);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(100, 20);
-            this.textBox4.TabIndex = 10;
+            this.guestList.HideSelection = false;
+            this.guestList.Location = new System.Drawing.Point(361, 97);
+            this.guestList.Name = "guestList";
+            this.guestList.Size = new System.Drawing.Size(336, 156);
+            this.guestList.TabIndex = 12;
+            this.guestList.UseCompatibleStateImageBehavior = false;
             // 
-            // textBox3
+            // addTxtBox
             // 
-            this.textBox3.Location = new System.Drawing.Point(147, 193);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 20);
-            this.textBox3.TabIndex = 9;
+            this.addTxtBox.Location = new System.Drawing.Point(102, 159);
+            this.addTxtBox.Name = "addTxtBox";
+            this.addTxtBox.Size = new System.Drawing.Size(145, 20);
+            this.addTxtBox.TabIndex = 11;
             // 
-            // textBox2
+            // emailTxtBox
             // 
-            this.textBox2.Location = new System.Drawing.Point(100, 90);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(100, 20);
-            this.textBox2.TabIndex = 8;
+            this.emailTxtBox.Location = new System.Drawing.Point(122, 230);
+            this.emailTxtBox.Name = "emailTxtBox";
+            this.emailTxtBox.Size = new System.Drawing.Size(145, 20);
+            this.emailTxtBox.TabIndex = 10;
             // 
-            // textBox1
+            // phoneTxtBox
             // 
-            this.textBox1.Location = new System.Drawing.Point(147, 120);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(100, 20);
-            this.textBox1.TabIndex = 7;
+            this.phoneTxtBox.Location = new System.Drawing.Point(122, 193);
+            this.phoneTxtBox.Name = "phoneTxtBox";
+            this.phoneTxtBox.Size = new System.Drawing.Size(145, 20);
+            this.phoneTxtBox.TabIndex = 9;
             // 
-            // label18
+            // idTxtBox
             // 
-            this.label18.AutoSize = true;
-            this.label18.Location = new System.Drawing.Point(27, 166);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(45, 13);
-            this.label18.TabIndex = 6;
-            this.label18.Text = "Address";
+            this.idTxtBox.Location = new System.Drawing.Point(102, 90);
+            this.idTxtBox.Name = "idTxtBox";
+            this.idTxtBox.Size = new System.Drawing.Size(145, 20);
+            this.idTxtBox.TabIndex = 8;
             // 
-            // label17
+            // nameTxtBox
             // 
-            this.label17.AutoSize = true;
-            this.label17.Location = new System.Drawing.Point(27, 233);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(73, 13);
-            this.label17.TabIndex = 5;
-            this.label17.Text = "Email Address";
+            this.nameTxtBox.Location = new System.Drawing.Point(102, 120);
+            this.nameTxtBox.Name = "nameTxtBox";
+            this.nameTxtBox.Size = new System.Drawing.Size(145, 20);
+            this.nameTxtBox.TabIndex = 7;
             // 
-            // label16
+            // addLabel
             // 
-            this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(27, 196);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(78, 13);
-            this.label16.TabIndex = 4;
-            this.label16.Text = "Phone Number";
+            this.addLabel.AutoSize = true;
+            this.addLabel.Location = new System.Drawing.Point(27, 166);
+            this.addLabel.Name = "addLabel";
+            this.addLabel.Size = new System.Drawing.Size(45, 13);
+            this.addLabel.TabIndex = 6;
+            this.addLabel.Text = "Address";
             // 
-            // label12
+            // emailLabel
             // 
-            this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(27, 97);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(18, 13);
-            this.label12.TabIndex = 3;
-            this.label12.Text = "ID";
+            this.emailLabel.AutoSize = true;
+            this.emailLabel.Location = new System.Drawing.Point(27, 233);
+            this.emailLabel.Name = "emailLabel";
+            this.emailLabel.Size = new System.Drawing.Size(73, 13);
+            this.emailLabel.TabIndex = 5;
+            this.emailLabel.Text = "Email Address";
             // 
-            // label11
+            // PhoneLabel
             // 
-            this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(27, 127);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(54, 13);
-            this.label11.TabIndex = 2;
-            this.label11.Text = "Full Name";
+            this.PhoneLabel.AutoSize = true;
+            this.PhoneLabel.Location = new System.Drawing.Point(27, 196);
+            this.PhoneLabel.Name = "PhoneLabel";
+            this.PhoneLabel.Size = new System.Drawing.Size(78, 13);
+            this.PhoneLabel.TabIndex = 4;
+            this.PhoneLabel.Text = "Phone Number";
             // 
-            // button5
+            // idLabel
             // 
-            this.button5.Location = new System.Drawing.Point(361, 17);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(130, 23);
-            this.button5.TabIndex = 1;
-            this.button5.Text = "Search Guest";
-            this.button5.UseVisualStyleBackColor = true;
+            this.idLabel.AutoSize = true;
+            this.idLabel.Location = new System.Drawing.Point(27, 97);
+            this.idLabel.Name = "idLabel";
+            this.idLabel.Size = new System.Drawing.Size(18, 13);
+            this.idLabel.TabIndex = 3;
+            this.idLabel.Text = "ID";
             // 
-            // button4
+            // nameLabel
             // 
-            this.button4.Location = new System.Drawing.Point(204, 17);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(108, 23);
-            this.button4.TabIndex = 0;
-            this.button4.Text = "Add New Guest";
-            this.button4.UseVisualStyleBackColor = true;
+            this.nameLabel.AutoSize = true;
+            this.nameLabel.Location = new System.Drawing.Point(27, 127);
+            this.nameLabel.Name = "nameLabel";
+            this.nameLabel.Size = new System.Drawing.Size(54, 13);
+            this.nameLabel.TabIndex = 2;
+            this.nameLabel.Text = "Full Name";
             // 
-            // tabPage3
+            // newGuestButton
             // 
-            this.tabPage3.BackColor = System.Drawing.Color.OldLace;
-            this.tabPage3.Controls.Add(this.textBox11);
-            this.tabPage3.Controls.Add(this.label24);
-            this.tabPage3.Controls.Add(this.button10);
-            this.tabPage3.Controls.Add(this.button9);
-            this.tabPage3.Controls.Add(this.textBox10);
-            this.tabPage3.Controls.Add(this.label23);
-            this.tabPage3.Controls.Add(this.textBox9);
-            this.tabPage3.Controls.Add(this.textBox8);
-            this.tabPage3.Controls.Add(this.textBox7);
-            this.tabPage3.Controls.Add(this.label22);
-            this.tabPage3.Controls.Add(this.label21);
-            this.tabPage3.Controls.Add(this.label20);
-            this.tabPage3.Location = new System.Drawing.Point(4, 22);
-            this.tabPage3.Name = "tabPage3";
-            this.tabPage3.Size = new System.Drawing.Size(745, 346);
-            this.tabPage3.TabIndex = 2;
-            this.tabPage3.Text = "Payment Information";
+            this.newGuestButton.Location = new System.Drawing.Point(222, 17);
+            this.newGuestButton.Name = "newGuestButton";
+            this.newGuestButton.Size = new System.Drawing.Size(108, 23);
+            this.newGuestButton.TabIndex = 0;
+            this.newGuestButton.Text = "Add New Guest";
+            this.newGuestButton.UseVisualStyleBackColor = true;
+            this.newGuestButton.Click += new System.EventHandler(this.newGuestButton_Click);
+            // 
+            // PaymentTab
+            // 
+            this.PaymentTab.BackColor = System.Drawing.Color.OldLace;
+            this.PaymentTab.Controls.Add(this.textBox11);
+            this.PaymentTab.Controls.Add(this.label24);
+            this.PaymentTab.Controls.Add(this.button10);
+            this.PaymentTab.Controls.Add(this.button9);
+            this.PaymentTab.Controls.Add(this.textBox10);
+            this.PaymentTab.Controls.Add(this.label23);
+            this.PaymentTab.Controls.Add(this.textBox9);
+            this.PaymentTab.Controls.Add(this.textBox8);
+            this.PaymentTab.Controls.Add(this.textBox7);
+            this.PaymentTab.Controls.Add(this.label22);
+            this.PaymentTab.Controls.Add(this.label21);
+            this.PaymentTab.Controls.Add(this.label20);
+            this.PaymentTab.Location = new System.Drawing.Point(4, 22);
+            this.PaymentTab.Name = "PaymentTab";
+            this.PaymentTab.Size = new System.Drawing.Size(745, 406);
+            this.PaymentTab.TabIndex = 2;
+            this.PaymentTab.Text = "Payment Information";
             // 
             // textBox11
             // 
@@ -551,7 +566,7 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(690, 546);
+            this.button1.Location = new System.Drawing.Point(690, 616);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 23);
             this.button1.TabIndex = 3;
@@ -560,7 +575,7 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(597, 546);
+            this.button2.Location = new System.Drawing.Point(594, 616);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(75, 23);
             this.button2.TabIndex = 4;
@@ -625,9 +640,8 @@
             this.panel2.Controls.Add(this.label2);
             this.panel2.Location = new System.Drawing.Point(1, -4);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(855, 88);
+            this.panel2.Size = new System.Drawing.Size(811, 88);
             this.panel2.TabIndex = 10;
-            this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
             // label1
             // 
@@ -648,7 +662,7 @@
             this.flowLayoutPanel1.Controls.Add(this.label9);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(1, 90);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(855, 20);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(811, 37);
             this.flowLayoutPanel1.TabIndex = 11;
             this.flowLayoutPanel1.Paint += new System.Windows.Forms.PaintEventHandler(this.flowLayoutPanel1_Paint);
             // 
@@ -668,7 +682,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(87)))), ((int)(((byte)(82)))));
-            this.ClientSize = new System.Drawing.Size(848, 619);
+            this.ClientSize = new System.Drawing.Size(810, 670);
             this.Controls.Add(this.label10);
             this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.panel2);
@@ -679,12 +693,12 @@
             this.Text = "Booking Form";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ReservationTab.ResumeLayout(false);
-            this.tabPage1.ResumeLayout(false);
-            this.tabPage1.PerformLayout();
-            this.tabPage2.ResumeLayout(false);
-            this.tabPage2.PerformLayout();
-            this.tabPage3.ResumeLayout(false);
-            this.tabPage3.PerformLayout();
+            this.Reservation.ResumeLayout(false);
+            this.Reservation.PerformLayout();
+            this.GuestTab.ResumeLayout(false);
+            this.GuestTab.PerformLayout();
+            this.PaymentTab.ResumeLayout(false);
+            this.PaymentTab.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.flowLayoutPanel1.ResumeLayout(false);
@@ -695,10 +709,9 @@
         }
 
         #endregion
-        private System.Windows.Forms.TabPage tabPage1;
-        private System.Windows.Forms.TabControl ReservationTab;
-        private System.Windows.Forms.TabPage tabPage2;
-        private System.Windows.Forms.TabPage tabPage3;
+        private System.Windows.Forms.TabPage Reservation;
+        private System.Windows.Forms.TabPage GuestTab;
+        private System.Windows.Forms.TabPage PaymentTab;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Button button1;
@@ -716,28 +729,27 @@
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
         private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Label idLabel;
+        private System.Windows.Forms.Label nameLabel;
+        private System.Windows.Forms.Button newGuestButton;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Label label14;
         private System.Windows.Forms.Label label13;
         private System.Windows.Forms.ListView listView1;
-        private System.Windows.Forms.Label label18;
-        private System.Windows.Forms.Label label17;
-        private System.Windows.Forms.Label label16;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.Label label19;
-        private System.Windows.Forms.ListView listView2;
-        private System.Windows.Forms.TextBox textBox5;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button7;
+        private System.Windows.Forms.Label addLabel;
+        private System.Windows.Forms.Label emailLabel;
+        private System.Windows.Forms.Label PhoneLabel;
+        private System.Windows.Forms.TextBox guestIdTxtBox;
+        private System.Windows.Forms.Label guestIdLabel;
+        private System.Windows.Forms.ListView guestList;
+        private System.Windows.Forms.TextBox addTxtBox;
+        private System.Windows.Forms.TextBox emailTxtBox;
+        private System.Windows.Forms.TextBox phoneTxtBox;
+        private System.Windows.Forms.TextBox idTxtBox;
+        private System.Windows.Forms.TextBox nameTxtBox;
+        private System.Windows.Forms.Button guestCancel;
+        private System.Windows.Forms.Button saveBtn;
         private System.Windows.Forms.Label label22;
         private System.Windows.Forms.Label label21;
         private System.Windows.Forms.Label label20;
@@ -750,6 +762,9 @@
         private System.Windows.Forms.TextBox textBox7;
         private System.Windows.Forms.TextBox textBox11;
         private System.Windows.Forms.Label label24;
+        private System.Windows.Forms.TabControl ReservationTab;
+        private System.Windows.Forms.Button searchBtn;
+        private System.Windows.Forms.Button searchGuest;
     }
 }
 

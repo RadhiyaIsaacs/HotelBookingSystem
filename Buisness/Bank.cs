@@ -8,5 +8,8 @@ namespace HotelBookingSystem.Buisness
 {
     internal class Bank
     {
+        private string BankId,BankName,branch;
+        private int accountNumber;
+        
     }
 }
